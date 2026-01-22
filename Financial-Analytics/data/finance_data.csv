@@ -1,0 +1,11 @@
+date,category,description,amount,type
+2025-01-01,Salary,January Salary,50000,Income
+2025-01-02,Rent,Room Rent,12000,Expense
+2025-01-05,Food,Grocery Shopping,4500,Expense
+2025-01-10,Transport,Bus & Fuel,2000,Expense
+2025-01-15,Freelance,Website Project,15000,Income
+2025-01-18,Entertainment,Movies & Games,3000,Expense
+2025-02-01,Salary,February Salary,50000,Income
+2025-02-03,Rent,Room Rent,12000,Expense
+2025-02-07,Food,Grocery Shopping,4800,Expense
+2025-02-14,Shopping,Clothes,6000,Expense
